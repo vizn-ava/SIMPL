@@ -1,9 +1,10 @@
 # Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention
 
-**Tingyu Cao**<sup>1\*</sup>, **Yuanbo Tang**<sup>1\*</sup>, Yan Tang<sup>1</sup>, Keer Hu<sup>1</sup>, Huaze Tang<sup>1</sup>, Yang Li<sup>2†</sup>
+**Tingyu Cao**<sup>1\*</sup>, **Yuanbo Tang**<sup>1\*</sup>, Yan Tang<sup>1</sup>, Keer Hu<sup>2</sup>, Huaze Tang<sup>1</sup>, Yang Li<sup>3†</sup>
 
 <sup>1</sup> Tsinghua Shenzhen International Graduate School, Tsinghua University, Shenzhen, China  
-<sup>2</sup> The Chinese University of Hong Kong, Shenzhen, China
+<sup>2</sup> Tiantong Storm Technology Co. Ltd., Shenzhen, China  
+<sup>3</sup> The Chinese University of Hong Kong, Shenzhen, China
 
 <sup>\*</sup> Equal contribution. <sup>†</sup> Corresponding author.
 
