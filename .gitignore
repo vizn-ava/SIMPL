@@ -1,0 +1,29 @@
+# Run outputs and private artifacts (may quote raw volunteer activity)
+outputs/
+research/
+tables/
+figures/
+*.pt
+*.pth
+*.parquet
+*.db
+*.sqlite
+*.jsonl
+_case_dump.txt
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

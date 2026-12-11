@@ -1,0 +1,981 @@
+{
+ "_note": "Aggregate prototype codebook (K=64, lambda_cal=0) of the AAAI-27 paper 'Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention'. It backs Table 2 and Figure 3 of the paper and Tables 8-10 and Figure 7 of the technical appendix. Verbatim participant contexts and exemplar queries are withheld to protect volunteer privacy (see the paper's Ethical Statement).",
+ "_license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "_fields": {
+  "proto_id": "prototype index (0-63)",
+  "name": "auto-generated prototype name (Chinese), as produced by the naming LLM; ten names are generalized for privacy (see name_generalized)",
+  "name_en": "English name, verbatim as printed in Tables 9-10 of the technical appendix",
+  "name_generalized": "true for the ten cards whose name was generalized for privacy in the public release: the eight cards marked with a dagger in appendix Tables 9-10, plus #06 and #58, whose Chinese names named a specific platform or programme; all numbers are unchanged",
+  "p_help": "Laplace-smoothed calibrated help rate p_j on the training fold",
+  "lift": "p_help divided by the training base rate",
+  "support": "soft support (sum of code weights)",
+  "stratum": "help-rate stratum (high / mid / low)",
+  "intent_dist": "distribution over benchmark intent categories (English glosses as in the technical appendix: information lookup, knowledge Q&A, ...)"
+ },
+ "cards": [
+  {
+   "proto_id": 48,
+   "name": "用户使用Gemini生成和调试Python代码，应用于图像分类与特征提取任务。",
+   "name_en": "Debugging Python for image classification beside Gemini",
+   "name_generalized": false,
+   "p_help": 0.971,
+   "lift": 2.106,
+   "support": 100.8,
+   "stratum": "high",
+   "intent_dist": {
+    "coding": 0.534,
+    "data analysis": 0.108
+   }
+  },
+  {
+   "proto_id": 23,
+   "name": "用户使用Word编辑金融实务文档并参考Gemini进行内容分析与整合。",
+   "name_en": "Editing finance documents in Word with Gemini analysis",
+   "name_generalized": false,
+   "p_help": 0.965,
+   "lift": 2.092,
+   "support": 72.3,
+   "stratum": "high",
+   "intent_dist": {
+    "advice": 0.692,
+    "knowledge Q&A": 0.164,
+    "content generation": 0.114
+   }
+  },
+  {
+   "proto_id": 5,
+   "name": "用户使用Gemini进行车辆分类与标签选择操作",
+   "name_en": "Vehicle classification / labeling with Gemini",
+   "name_generalized": false,
+   "p_help": 0.956,
+   "lift": 2.072,
+   "support": 76.1,
+   "stratum": "high",
+   "intent_dist": {
+    "knowledge Q&A": 0.254,
+    "content generation": 0.171
+   }
+  },
+  {
+   "proto_id": 57,
+   "name": "用户使用Gemini分析卫星产业链企业信息",
+   "name_en": "Analyzing satellite-industry companies with Gemini",
+   "name_generalized": true,
+   "p_help": 0.951,
+   "lift": 2.063,
+   "support": 71.4,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.376,
+    "information lookup": 0.187,
+    "knowledge Q&A": 0.123,
+    "summarization": 0.107
+   }
+  },
+  {
+   "proto_id": 29,
+   "name": "用户通过Gemini学习财务会计处理方法与概念对比",
+   "name_en": "Learning financial-accounting methods and concepts via Gemini",
+   "name_generalized": false,
+   "p_help": 0.946,
+   "lift": 2.052,
+   "support": 71.6,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.207,
+    "knowledge Q&A": 0.177,
+    "information lookup": 0.169,
+    "advice": 0.125
+   }
+  },
+  {
+   "proto_id": 39,
+   "name": "用户整合跨境投资数据用于研究报告制作。",
+   "name_en": "Integrating cross-border investment data for research reports",
+   "name_generalized": true,
+   "p_help": 0.945,
+   "lift": 2.048,
+   "support": 43.8,
+   "stratum": "high",
+   "intent_dist": {
+    "information lookup": 0.753
+   }
+  },
+  {
+   "proto_id": 7,
+   "name": "用户使用搜索引擎和AI工具进行信息查询与文档分析。",
+   "name_en": "Search engine + AI tools for lookup & document analysis",
+   "name_generalized": false,
+   "p_help": 0.941,
+   "lift": 2.039,
+   "support": 57.7,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.39,
+    "information lookup": 0.12,
+    "knowledge Q&A": 0.111
+   }
+  },
+  {
+   "proto_id": 22,
+   "name": "用户通过ChatGPT进行多年度赛道交易数据分析与可视化",
+   "name_en": "Multi-year sector trading-data analysis & visualization via ChatGPT",
+   "name_generalized": false,
+   "p_help": 0.933,
+   "lift": 2.023,
+   "support": 59.3,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.595,
+    "coding": 0.226
+   }
+  },
+  {
+   "proto_id": 49,
+   "name": "用户使用AI助手辅助编写MNIST数据集的神经网络代码",
+   "name_en": "Writing MNIST neural-network code with an AI assistant",
+   "name_generalized": false,
+   "p_help": 0.93,
+   "lift": 2.015,
+   "support": 62.8,
+   "stratum": "high",
+   "intent_dist": {
+    "coding": 0.759
+   }
+  },
+  {
+   "proto_id": 16,
+   "name": "用户通过浏览器分析公司技术与投资价值，聚焦于核心竞争力评估。",
+   "name_en": "Assessing company tech & core competitiveness in the browser",
+   "name_generalized": false,
+   "p_help": 0.919,
+   "lift": 1.992,
+   "support": 61.7,
+   "stratum": "high",
+   "intent_dist": {
+    "advice": 0.399,
+    "knowledge Q&A": 0.195
+   }
+  },
+  {
+   "proto_id": 33,
+   "name": "用户使用Gemini深入探讨强化学习论文技术细节",
+   "name_en": "Discussing RL-paper technical details with Gemini",
+   "name_generalized": false,
+   "p_help": 0.894,
+   "lift": 1.938,
+   "support": 62.7,
+   "stratum": "high",
+   "intent_dist": {
+    "knowledge Q&A": 0.432,
+    "summarization": 0.141,
+    "coding": 0.123
+   }
+  },
+  {
+   "proto_id": 45,
+   "name": "用户使用Gemini分析和对比PC预测数据表格。",
+   "name_en": "Comparing PC forecast tables with Gemini",
+   "name_generalized": false,
+   "p_help": 0.868,
+   "lift": 1.881,
+   "support": 70.1,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.448,
+    "format conversion": 0.112
+   }
+  },
+  {
+   "proto_id": 35,
+   "name": "用户使用AI工具解析金融计算题并整理文档",
+   "name_en": "Solving finance calculation problems with AI, organizing docs",
+   "name_generalized": false,
+   "p_help": 0.86,
+   "lift": 1.865,
+   "support": 68.4,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.234,
+    "knowledge Q&A": 0.214,
+    "information lookup": 0.116,
+    "math": 0.106
+   }
+  },
+  {
+   "proto_id": 26,
+   "name": "用户使用Notepad整理融资信息，结合AI工具进行数据查询与分析。",
+   "name_en": "Organizing financing info in Notepad with AI-assisted queries",
+   "name_generalized": false,
+   "p_help": 0.848,
+   "lift": 1.838,
+   "support": 65.7,
+   "stratum": "high",
+   "intent_dist": {
+    "information lookup": 0.315,
+    "data analysis": 0.252,
+    "knowledge Q&A": 0.13
+   }
+  },
+  {
+   "proto_id": 55,
+   "name": "用户使用AI助手进行文本润色与写作指导，应用于学术及公文写作场景。",
+   "name_en": "AI-assisted text polishing for academic/official writing",
+   "name_generalized": false,
+   "p_help": 0.83,
+   "lift": 1.8,
+   "support": 76.3,
+   "stratum": "high",
+   "intent_dist": {
+    "advice": 0.19,
+    "document editing": 0.151,
+    "coding": 0.126,
+    "knowledge Q&A": 0.123,
+    "content generation": 0.113
+   }
+  },
+  {
+   "proto_id": 25,
+   "name": "用户通过DeepSeek查询构建工具代码加密相关技术问题",
+   "name_en": "Querying build-tool code-encryption issues via DeepSeek",
+   "name_generalized": true,
+   "p_help": 0.77,
+   "lift": 1.67,
+   "support": 64.0,
+   "stratum": "high",
+   "intent_dist": {
+    "content generation": 0.204,
+    "coding": 0.176,
+    "advice": 0.167,
+    "knowledge Q&A": 0.161,
+    "data analysis": 0.124
+   }
+  },
+  {
+   "proto_id": 38,
+   "name": "用户使用AI助手对文档进行总结和阅读。",
+   "name_en": "Summarizing and reading documents with an AI assistant",
+   "name_generalized": false,
+   "p_help": 0.752,
+   "lift": 1.631,
+   "support": 54.9,
+   "stratum": "high",
+   "intent_dist": {
+    "knowledge Q&A": 0.245,
+    "summarization": 0.164,
+    "advice": 0.136
+   }
+  },
+  {
+   "proto_id": 17,
+   "name": "用户使用Excel分析VC投资数据并借助AI工具生成报告",
+   "name_en": "Analyzing VC investment data in Excel with AI-generated reports",
+   "name_generalized": false,
+   "p_help": 0.745,
+   "lift": 1.616,
+   "support": 59.7,
+   "stratum": "high",
+   "intent_dist": {
+    "data analysis": 0.688,
+    "content generation": 0.13
+   }
+  },
+  {
+   "proto_id": 0,
+   "name": "用户使用Kimi分析子公司治理与母公司管控问题",
+   "name_en": "Analyzing subsidiary governance & parent-company control with Kimi",
+   "name_generalized": false,
+   "p_help": 0.669,
+   "lift": 1.45,
+   "support": 117.2,
+   "stratum": "mid",
+   "intent_dist": {
+    "translation": 0.387,
+    "advice": 0.175,
+    "coding": 0.148
+   }
+  },
+  {
+   "proto_id": 3,
+   "name": "用户浏览疾病治疗方案及药物策略文档。",
+   "name_en": "Browsing disease-treatment & drug-strategy documents",
+   "name_generalized": true,
+   "p_help": 0.655,
+   "lift": 1.42,
+   "support": 64.3,
+   "stratum": "mid",
+   "intent_dist": {
+    "knowledge Q&A": 0.382,
+    "information lookup": 0.266,
+    "coding": 0.117
+   }
+  },
+  {
+   "proto_id": 12,
+   "name": "用户进行多任务切换，评估公司技术与投资价值。",
+   "name_en": "Multi-task switching to assess company tech & investment value",
+   "name_generalized": false,
+   "p_help": 0.651,
+   "lift": 1.411,
+   "support": 67.5,
+   "stratum": "mid",
+   "intent_dist": {
+    "data analysis": 0.274,
+    "advice": 0.258,
+    "comparison": 0.147,
+    "summarization": 0.106
+   }
+  },
+  {
+   "proto_id": 27,
+   "name": "用户浏览新股及相关行业报告",
+   "name_en": "Browsing IPO and industry reports",
+   "name_generalized": true,
+   "p_help": 0.624,
+   "lift": 1.352,
+   "support": 46.4,
+   "stratum": "mid",
+   "intent_dist": {
+    "information lookup": 0.405,
+    "knowledge Q&A": 0.236,
+    "summarization": 0.168
+   }
+  },
+  {
+   "proto_id": 32,
+   "name": "用户使用ChatGPT辅助进行Python数据分析与代码修改。",
+   "name_en": "Python data analysis & code edits assisted by ChatGPT",
+   "name_generalized": false,
+   "p_help": 0.609,
+   "lift": 1.32,
+   "support": 66.4,
+   "stratum": "mid",
+   "intent_dist": {
+    "coding": 0.635
+   }
+  },
+  {
+   "proto_id": 41,
+   "name": "用户使用Word查看并编辑行业周报文档，分析市场动态与并购计划。",
+   "name_en": "Editing industry weekly reports in Word (markets, M&A)",
+   "name_generalized": false,
+   "p_help": 0.561,
+   "lift": 1.217,
+   "support": 58.6,
+   "stratum": "mid",
+   "intent_dist": {
+    "summarization": 0.287,
+    "advice": 0.194,
+    "knowledge Q&A": 0.119,
+    "content generation": 0.118,
+    "information lookup": 0.117
+   }
+  },
+  {
+   "proto_id": 47,
+   "name": "用户使用Cursor进行电池材料的文献调研与报告撰写。",
+   "name_en": "Literature research & report writing on battery materials in Cursor",
+   "name_generalized": true,
+   "p_help": 0.552,
+   "lift": 1.196,
+   "support": 55.1,
+   "stratum": "mid",
+   "intent_dist": {
+    "content generation": 0.442,
+    "coding": 0.134,
+    "information lookup": 0.131
+   }
+  },
+  {
+   "proto_id": 1,
+   "name": "用户通过浏览器阅读和比较金融领域的Transformer模型论文。",
+   "name_en": "Reading & comparing finance Transformer papers in the browser",
+   "name_generalized": false,
+   "p_help": 0.545,
+   "lift": 1.182,
+   "support": 63.8,
+   "stratum": "mid",
+   "intent_dist": {
+    "knowledge Q&A": 0.351,
+    "advice": 0.124,
+    "unclassified": 0.118,
+    "data analysis": 0.117
+   }
+  },
+  {
+   "proto_id": 9,
+   "name": "用户在Chrome中对比分析品牌信息，进行行业研究。",
+   "name_en": "Comparing brand information for industry research",
+   "name_generalized": true,
+   "p_help": 0.515,
+   "lift": 1.116,
+   "support": 63.9,
+   "stratum": "mid",
+   "intent_dist": {
+    "data analysis": 0.181,
+    "knowledge Q&A": 0.169,
+    "information lookup": 0.15,
+    "comparison": 0.121,
+    "summarization": 0.12
+   }
+  },
+  {
+   "proto_id": 62,
+   "name": "用户使用Cursor进行LLM交互与代码生成处理任务",
+   "name_en": "LLM interaction & code generation in Cursor",
+   "name_generalized": false,
+   "p_help": 0.499,
+   "lift": 1.083,
+   "support": 54.2,
+   "stratum": "mid",
+   "intent_dist": {
+    "advice": 0.204,
+    "coding": 0.199,
+    "content generation": 0.184,
+    "data analysis": 0.146
+   }
+  },
+  {
+   "proto_id": 42,
+   "name": "用户查阅国家数字市场及手机销售数据报告。",
+   "name_en": "Reviewing national digital-market & phone-sales reports",
+   "name_generalized": true,
+   "p_help": 0.475,
+   "lift": 1.031,
+   "support": 67.5,
+   "stratum": "mid",
+   "intent_dist": {
+    "data analysis": 0.405,
+    "advice": 0.189,
+    "information lookup": 0.126
+   }
+  },
+  {
+   "proto_id": 14,
+   "name": "用户使用Kimi进行文化类测验学习与答题准备。",
+   "name_en": "Culture-quiz learning and answer preparation with Kimi",
+   "name_generalized": false,
+   "p_help": 0.442,
+   "lift": 0.959,
+   "support": 65.2,
+   "stratum": "mid",
+   "intent_dist": {
+    "content generation": 0.18,
+    "coding": 0.156,
+    "translation": 0.139,
+    "advice": 0.131,
+    "knowledge Q&A": 0.127
+   }
+  },
+  {
+   "proto_id": 46,
+   "name": "用户通过浏览器分析股票下跌原因并查阅相关财务信息。",
+   "name_en": "Analyzing stock declines and financial info in the browser",
+   "name_generalized": false,
+   "p_help": 0.442,
+   "lift": 0.957,
+   "support": 66.2,
+   "stratum": "mid",
+   "intent_dist": {
+    "data analysis": 0.38,
+    "knowledge Q&A": 0.229,
+    "translation": 0.131,
+    "coding": 0.102
+   }
+  },
+  {
+   "proto_id": 8,
+   "name": "用户使用WPS编辑英文作文并进行内容校对与修改。",
+   "name_en": "Editing English essays in WPS with proofreading",
+   "name_generalized": false,
+   "p_help": 0.438,
+   "lift": 0.949,
+   "support": 69.9,
+   "stratum": "mid",
+   "intent_dist": {
+    "knowledge Q&A": 0.393,
+    "translation": 0.166,
+    "content generation": 0.163
+   }
+  },
+  {
+   "proto_id": 21,
+   "name": "用户使用PowerPoint编辑金融案例演示文稿，聚焦货币互换内容。",
+   "name_en": "Editing finance-case slides in PowerPoint (currency swaps)",
+   "name_generalized": false,
+   "p_help": 0.376,
+   "lift": 0.815,
+   "support": 57.0,
+   "stratum": "mid",
+   "intent_dist": {
+    "data analysis": 0.576,
+    "knowledge Q&A": 0.193,
+    "information lookup": 0.135
+   }
+  },
+  {
+   "proto_id": 31,
+   "name": "用户通过浏览器学习金融工具分析与成本计算。",
+   "name_en": "Learning financial-instrument analysis & cost calculation",
+   "name_generalized": false,
+   "p_help": 0.37,
+   "lift": 0.801,
+   "support": 67.6,
+   "stratum": "mid",
+   "intent_dist": {
+    "knowledge Q&A": 0.555,
+    "data analysis": 0.232
+   }
+  },
+  {
+   "proto_id": 43,
+   "name": "用户使用Excel整理生物医药领域专业术语及临床试验数据。",
+   "name_en": "Organizing biomedical terminology & clinical-trial data in Excel",
+   "name_generalized": false,
+   "p_help": 0.333,
+   "lift": 0.722,
+   "support": 60.5,
+   "stratum": "mid",
+   "intent_dist": {
+    "knowledge Q&A": 0.634,
+    "advice": 0.118,
+    "summarization": 0.103
+   }
+  },
+  {
+   "proto_id": 34,
+   "name": "查看医药研发报告及财务预测数据",
+   "name_en": "Viewing pharma R&D reports and financial forecasts",
+   "name_generalized": false,
+   "p_help": 0.318,
+   "lift": 0.689,
+   "support": 79.2,
+   "stratum": "mid",
+   "intent_dist": {
+    "information lookup": 0.279,
+    "knowledge Q&A": 0.212,
+    "data analysis": 0.118
+   }
+  },
+  {
+   "proto_id": 56,
+   "name": "用户使用WPS阅读并分析学术论文，调用AI工具辅助理解。",
+   "name_en": "Reading academic papers in WPS with AI-assisted understanding",
+   "name_generalized": false,
+   "p_help": 0.307,
+   "lift": 0.666,
+   "support": 72.3,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.337,
+    "knowledge Q&A": 0.291,
+    "information lookup": 0.101
+   }
+  },
+  {
+   "proto_id": 6,
+   "name": "用户通过私募股权数据平台浏览多家科技公司融资历史与企业发展信息。",
+   "name_en": "Browsing startup financing histories on a PE-data platform",
+   "name_generalized": true,
+   "p_help": 0.289,
+   "lift": 0.627,
+   "support": 76.6,
+   "stratum": "low",
+   "intent_dist": {
+    "advice": 0.369,
+    "data analysis": 0.266,
+    "knowledge Q&A": 0.157
+   }
+  },
+  {
+   "proto_id": 30,
+   "name": "用户在电子表格中编辑数据并频繁保存或关闭文件。",
+   "name_en": "Editing spreadsheets with frequent saves/closes",
+   "name_generalized": false,
+   "p_help": 0.274,
+   "lift": 0.593,
+   "support": 63.9,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.592,
+    "information lookup": 0.231
+   }
+  },
+  {
+   "proto_id": 10,
+   "name": "处理与项目投资相关的演示文稿和邮件资料。",
+   "name_en": "Investment-related slides and email materials",
+   "name_generalized": false,
+   "p_help": 0.267,
+   "lift": 0.58,
+   "support": 66.2,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.487,
+    "information lookup": 0.224
+   }
+  },
+  {
+   "proto_id": 59,
+   "name": "编辑金融策略文档，结合图表与数据分析进行文档优化与调整。",
+   "name_en": "Editing finance-strategy documents with charts and data",
+   "name_generalized": false,
+   "p_help": 0.24,
+   "lift": 0.52,
+   "support": 63.4,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.303,
+    "data analysis": 0.293
+   }
+  },
+  {
+   "proto_id": 61,
+   "name": "用户使用PixPin截取并编辑数学公式文档。",
+   "name_en": "Capturing & editing math-formula screenshots with PixPin",
+   "name_generalized": false,
+   "p_help": 0.222,
+   "lift": 0.481,
+   "support": 51.9,
+   "stratum": "low",
+   "intent_dist": {
+    "information lookup": 0.184,
+    "coding": 0.131,
+    "knowledge Q&A": 0.104
+   }
+  },
+  {
+   "proto_id": 53,
+   "name": "用户在大模型服务平台浏览文本模型技术文档，准备进行模型测试或搜索。",
+   "name_en": "Browsing LLM-platform docs, preparing model tests",
+   "name_generalized": false,
+   "p_help": 0.212,
+   "lift": 0.46,
+   "support": 40.6,
+   "stratum": "low",
+   "intent_dist": {
+    "advice": 0.275,
+    "information lookup": 0.143,
+    "coding": 0.142,
+    "unclassified": 0.137,
+    "data analysis": 0.126
+   }
+  },
+  {
+   "proto_id": 50,
+   "name": "浏览和管理项目相关截图及数据文件",
+   "name_en": "Browsing & managing project screenshots and data files",
+   "name_generalized": false,
+   "p_help": 0.211,
+   "lift": 0.457,
+   "support": 53.1,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.388,
+    "content generation": 0.105,
+    "information lookup": 0.105,
+    "summarization": 0.105,
+    "data analysis": 0.101
+   }
+  },
+  {
+   "proto_id": 63,
+   "name": "编辑药物研发文档，整理问题汇总与临床试验信息",
+   "name_en": "Editing drug-R&D documents (issue lists, clinical trials)",
+   "name_generalized": false,
+   "p_help": 0.187,
+   "lift": 0.406,
+   "support": 48.6,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.39,
+    "information lookup": 0.361,
+    "advice": 0.139
+   }
+  },
+  {
+   "proto_id": 19,
+   "name": "用户使用工具进行数据筛选与报告生成操作。",
+   "name_en": "Data filtering and report generation with desktop tools",
+   "name_generalized": false,
+   "p_help": 0.168,
+   "lift": 0.364,
+   "support": 54.2,
+   "stratum": "low",
+   "intent_dist": {
+    "translation": 0.295,
+    "content generation": 0.215,
+    "information lookup": 0.172
+   }
+  },
+  {
+   "proto_id": 52,
+   "name": "分析不同国家智能手机市场份额数据",
+   "name_en": "Analyzing smartphone market share across countries",
+   "name_generalized": false,
+   "p_help": 0.164,
+   "lift": 0.355,
+   "support": 56.5,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.57,
+    "content generation": 0.192,
+    "translation": 0.128
+   }
+  },
+  {
+   "proto_id": 54,
+   "name": "用户在进行多因子模型开发与调试工作。",
+   "name_en": "Multi-factor model development and debugging",
+   "name_generalized": false,
+   "p_help": 0.163,
+   "lift": 0.352,
+   "support": 67.0,
+   "stratum": "low",
+   "intent_dist": {
+    "coding": 0.485,
+    "advice": 0.19,
+    "data analysis": 0.107
+   }
+  },
+  {
+   "proto_id": 4,
+   "name": "用户使用Edge新建标签页进行网页浏览和文件操作。",
+   "name_en": "Edge new-tab browsing and file operations",
+   "name_generalized": false,
+   "p_help": 0.144,
+   "lift": 0.313,
+   "support": 83.2,
+   "stratum": "low",
+   "intent_dist": {
+    "comparison": 0.222,
+    "advice": 0.212,
+    "unclassified": 0.182,
+    "data analysis": 0.122,
+    "format conversion": 0.103
+   }
+  },
+  {
+   "proto_id": 60,
+   "name": "用户通过SSH在VSCode中调试和运行深度学习模型训练脚本。",
+   "name_en": "Debugging deep-learning training scripts over SSH in VSCode",
+   "name_generalized": false,
+   "p_help": 0.141,
+   "lift": 0.306,
+   "support": 73.7,
+   "stratum": "low",
+   "intent_dist": {
+    "coding": 0.882,
+    "information lookup": 0.113
+   }
+  },
+  {
+   "proto_id": 2,
+   "name": "用户在多任务处理中频繁切换不同应用程序窗口。",
+   "name_en": "Rapid window switching across applications",
+   "name_generalized": false,
+   "p_help": 0.131,
+   "lift": 0.284,
+   "support": 64.8,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.402,
+    "coding": 0.296,
+    "information lookup": 0.167
+   }
+  },
+  {
+   "proto_id": 18,
+   "name": "用户使用WPS处理材料热力学实验相关文档与作业。",
+   "name_en": "Materials-thermodynamics lab documents and homework in WPS",
+   "name_generalized": false,
+   "p_help": 0.125,
+   "lift": 0.27,
+   "support": 70.9,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.492,
+    "advice": 0.297,
+    "document editing": 0.135
+   }
+  },
+  {
+   "proto_id": 51,
+   "name": "用户使用Excel处理金融数据，进行K线图分析与数据导入。",
+   "name_en": "Processing financial data in Excel (K-line charts, imports)",
+   "name_generalized": false,
+   "p_help": 0.123,
+   "lift": 0.266,
+   "support": 75.6,
+   "stratum": "low",
+   "intent_dist": {
+    "format conversion": 0.207,
+    "data analysis": 0.191,
+    "advice": 0.155,
+    "coding": 0.131
+   }
+  },
+  {
+   "proto_id": 11,
+   "name": "用户在文件资源管理器中进行数据相关文件的浏览与整理操作。",
+   "name_en": "Organizing data files in File Explorer",
+   "name_generalized": false,
+   "p_help": 0.112,
+   "lift": 0.244,
+   "support": 67.1,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.303,
+    "coding": 0.24,
+    "information lookup": 0.227,
+    "summarization": 0.136
+   }
+  },
+  {
+   "proto_id": 20,
+   "name": "用户使用Xshell进行远程服务器系统管理和开发操作。",
+   "name_en": "Remote server administration & development via Xshell",
+   "name_generalized": false,
+   "p_help": 0.092,
+   "lift": 0.2,
+   "support": 40.4,
+   "stratum": "low",
+   "intent_dist": {
+    "advice": 0.362,
+    "data analysis": 0.325,
+    "coding": 0.258
+   }
+  },
+  {
+   "proto_id": 15,
+   "name": "用户在桌面环境中浏览文件和应用程序，准备启动任务。",
+   "name_en": "Browsing desktop files and apps, preparing to start a task",
+   "name_generalized": false,
+   "p_help": 0.091,
+   "lift": 0.198,
+   "support": 61.4,
+   "stratum": "low",
+   "intent_dist": {
+    "information lookup": 0.294,
+    "summarization": 0.258,
+    "knowledge Q&A": 0.206,
+    "coding": 0.13
+   }
+  },
+  {
+   "proto_id": 58,
+   "name": "浏览飞书云文档，查看项目管理与工作流程相关资料。",
+   "name_en": "Browsing Feishu cloud docs (project management workflows)",
+   "name_generalized": true,
+   "p_help": 0.09,
+   "lift": 0.196,
+   "support": 67.2,
+   "stratum": "low",
+   "intent_dist": {
+    "summarization": 0.295,
+    "information lookup": 0.227,
+    "translation": 0.226,
+    "coding": 0.144
+   }
+  },
+  {
+   "proto_id": 40,
+   "name": "分析合金相图，研究成分与温度对相变的影响",
+   "name_en": "Analyzing alloy phase diagrams (composition & temperature)",
+   "name_generalized": false,
+   "p_help": 0.082,
+   "lift": 0.177,
+   "support": 84.5,
+   "stratum": "low",
+   "intent_dist": {
+    "document editing": 0.397,
+    "data analysis": 0.387,
+    "summarization": 0.181
+   }
+  },
+  {
+   "proto_id": 13,
+   "name": "用户使用Edge浏览材料热力学实验文档，查阅操作步骤与相图分析。",
+   "name_en": "Reading materials-thermodynamics lab docs (procedures, phase diagrams)",
+   "name_generalized": false,
+   "p_help": 0.076,
+   "lift": 0.165,
+   "support": 65.6,
+   "stratum": "low",
+   "intent_dist": {
+    "information lookup": 0.774,
+    "data analysis": 0.12
+   }
+  },
+  {
+   "proto_id": 28,
+   "name": "使用腾讯会议进行在线会议并配合标注工具协作。",
+   "name_en": "Online meetings in Tencent Meeting with annotation tools",
+   "name_generalized": false,
+   "p_help": 0.053,
+   "lift": 0.115,
+   "support": 41.2,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.974
+   }
+  },
+  {
+   "proto_id": 44,
+   "name": "用户在锁屏后短暂解锁并快速操作程序管理器。",
+   "name_en": "Brief unlock and quick task-manager operations after lock screen",
+   "name_generalized": false,
+   "p_help": 0.051,
+   "lift": 0.11,
+   "support": 59.9,
+   "stratum": "low",
+   "intent_dist": {
+    "summarization": 0.693,
+    "translation": 0.294
+   }
+  },
+  {
+   "proto_id": 37,
+   "name": "处理公司财务报告与模型分析，涉及PDF编辑和Excel操作。",
+   "name_en": "Editing financial-report PDFs and Excel models",
+   "name_generalized": false,
+   "p_help": 0.029,
+   "lift": 0.063,
+   "support": 76.6,
+   "stratum": "low",
+   "intent_dist": {
+    "data analysis": 0.972
+   }
+  },
+  {
+   "proto_id": 24,
+   "name": "使用WPS处理文档时频繁切换至Edge浏览Google Gemini相关内容。",
+   "name_en": "WPS documents with frequent switches to Gemini in Edge",
+   "name_generalized": false,
+   "p_help": 0.028,
+   "lift": 0.062,
+   "support": 79.2,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.251,
+    "translation": 0.215,
+    "information lookup": 0.167,
+    "coding": 0.152
+   }
+  },
+  {
+   "proto_id": 36,
+   "name": "准备和修改演示文稿内容，涉及多应用协作与文件交互。",
+   "name_en": "Preparing slides across multiple applications",
+   "name_generalized": false,
+   "p_help": 0.028,
+   "lift": 0.06,
+   "support": 79.6,
+   "stratum": "low",
+   "intent_dist": {
+    "knowledge Q&A": 0.813,
+    "content generation": 0.136
+   }
+  }
+ ]
+}

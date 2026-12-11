@@ -1,0 +1,63 @@
+# Experiment hyper-parameters. Edit here or override on the command line;
+# results are written to outputs/runs/<run_id>/.
+
+# ---------- Data and segmentation ----------
+data:
+  segment_length: 64          # L: events per segment (tensor rows = time order)
+  discard_partial_tail: true    # drop a trailing segment shorter than L
+  embed_model: text-embedding-v3
+  embed_dimensions: 1024
+  embed_fields: [event_summary] # app_name may be added
+
+# ---------- Split (Phase 1 trains the dictionary on everything; holdout only
+#            validates the mining result) ----------
+split:
+  mode: global_pooled         # global_pooled | holdout_participants
+  holdout_participants:       # used only when split.mode=holdout_participants
+    - P12
+    - P09
+  # The dictionary is learned on train; mining and naming happen on train;
+  # holdout is used only to evaluate transfer and coverage.
+
+# ---------- Dictionary learning (PyTorch, main path) T ~ D@R,
+#            D unconstrained + R non-negative sparse ----------
+dict_learning:
+  rank: 128                   # K: number of dictionary atoms
+  svd_dim: 256                # flattened 65536-d features are first reduced by SVD
+                              # to this dimension (well-posed and CPU-feasible)
+  epochs: 5000
+  lr: 0.02                    # the earlier 4e-5 was too small and froze the
+                              # parameters; after reduction 0.02 converges
+  sparse_weight: 0.3          # L1 weight on R; a sweep showed 0.3 separates well
+                              # while barely hurting reconstruction
+  output_dir: torch_dict      # relative to outputs/
+  # Note: D must stay unconstrained. Embeddings contain ~51% negative values, so
+  # a non-negative basis cannot fit them; this was the main cause of the earlier
+  # degenerate runs.
+
+# ---------- Activation definition (interpretation layer, scale-free; the
+#            magnitude of R drifts with sparse_weight) ----------
+activation:
+  top_k_per_segment: 5        # the k largest-coefficient atoms of a segment count
+                              # as that segment's active atoms (primary setting)
+
+# ---------- Pattern mining ----------
+mining:
+  min_atom_segments: 10       # minimum activating segments to qualify as a common pattern
+  min_participants: 8         # minimum distinct volunteers for a cross-user pattern
+  ngram_n: 3                  # n-gram order over inter-segment atom sequences
+  transition_min_count: 3     # minimum edge count before a transition is drawn
+
+# ---------- LLM naming (DashScope text generation) ----------
+llm_label:
+  model: qwen-plus            # or qwen-turbo
+  top_segments_per_atom: 8    # top segments taken per atom
+  events_per_segment_sample: 6 # event_summary lines sampled per segment for the LLM
+  max_atoms_to_label: 30      # label only the top atoms by cross-user coverage
+
+# ---------- Visualization ----------
+viz:
+  tsne_atoms: true
+  transition_heatmap: true
+  atom_coverage_bar: true
+  segment_activation_timeline: true  # pick 1-2 volunteers to plot atom sequences

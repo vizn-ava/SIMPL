@@ -1,0 +1,19 @@
+# Verified against the environment used for the reported runs.
+# Versions are lower bounds; the pinned column shows what we actually ran.
+numpy>=1.24                 # ran 2.5.1
+pandas>=2.0                 # ran 3.0.5
+pyarrow>=14.0               # ran 25.0.0   parquet embedding cache
+torch>=2.0                  # ran 2.13.0
+scikit-learn>=1.3           # ran 1.9.0    t-SNE, logistic calibrator, NMF
+scipy>=1.10                 # ran 1.18.0   statistical tests, sparse ops
+matplotlib>=3.7             # ran 3.11.1   figures
+openai>=1.30                # ran 2.49.0   DashScope OpenAI-compatible client
+httpx>=0.27                 # ran 0.28.1   async embedding/LLM requests
+sentence-transformers>=3.0  # ran 5.6.1    SemSim calibration only
+tqdm>=4.65                  # ran 4.70.0
+pyyaml>=6.0                 # ran 6.0.3    experiments.yaml
+python-dotenv>=1.0          # ran 1.2.2    reads .env for API keys
+
+# Not on PyPI: scripts/pa_crosscheck_official.py imports `proactive_env`, the
+# official ProAgentBench evaluator. Obtain it from the benchmark release and put
+# it on PYTHONPATH. Every other script runs without it.

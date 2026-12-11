@@ -17,8 +17,21 @@ Most LLM agents remain reactive: they act only after an explicit instruction. A 
 ## Resources
 
 - **Technical appendix (PDF):** [appendix/Appendix_AAAI27_46418.pdf](appendix/Appendix_AAAI27_46418.pdf). AAAI proceedings do not include supplementary material, so the appendix cited in the paper (Appendices A–N) is published here. It is a privacy-reviewed public version; Appendix N lists what was generalized.
-- **Code and codebook:** coming soon.
+- **Code and codebook:** [code/](code/). The full code framework used in the paper, plus the released K=64 prototype codebook ([code/data/codebook_K64_cards.json](code/data/codebook_K64_cards.json)). See [code/README.md](code/README.md) for the layout, the paper-to-code naming map, and which script produces each table and figure.
 - **arXiv extended version:** coming soon.
+
+## Code
+
+This release provides the full code framework used in the paper. It is not packaged for one-click reproduction: data paths are placeholders (`<PROJECT_ROOT>`, `SIMPL_DATA_ROOT`), the original LLM snapshot (`qwen3-max-2025-09-23`) is retired, and private volunteer data are not released.
+
+- **Without any data**, `python code/figure_scripts/gen_camera_small_figs.py` regenerates Figure 3 from the released codebook, and Figure 4 and the appendix LOUO figure from their reported numbers.
+- **With ProAgentBench** ([arXiv:2602.04482](https://arxiv.org/abs/2602.04482); obtain it from its official release under its own terms) and a DashScope API key, the benchmark-side pipeline can be re-run: embedding, SIMPL training, card mining, the six memory baselines, and the single-call evaluation.
+- **The volunteer activity corpus is not released**, so the raw-stream experiments (the 16 × 256 hierarchy, transfer, Figure 2(c)) cannot be re-run from this repository. Some scripts write HTML pages or intermediate files that quote raw activity when run on private data; [code/README.md](code/README.md) lists them and `code/tools/sanitize_atlas_html.py` scrubs the atlas-browser pages.
+- **Not included in v1:** the runs on `qwen3.7-max-2026-06-08` from the author response (appendix Table 22, the same-channel dense probe), the user-clustered bootstrap, trained checkpoints, and per-sample prediction records.
+
+## License
+
+Code: [MIT](LICENSE). Codebook: [CC BY 4.0](DATA_LICENSE.md). ProAgentBench is distributed by its authors under its own terms. The technical appendix PDF is not covered by either license.
 
 ## Citation
 
@@ -28,6 +41,7 @@ Most LLM agents remain reactive: they act only after an explicit instruction. A 
   author    = {Cao, Tingyu and Tang, Yuanbo and Tang, Yan and Hu, Keer and Tang, Huaze and Li, Yang},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   volume    = {41},
+  pages     = {TBD},
   year      = {2027}
 }
 ```
